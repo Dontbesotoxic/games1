@@ -1,0 +1,22 @@
+---
+import { SITE } from '../data/site';
+interface Props { variant?: 'banner' | 'rect'; adSlot?: string; class?: string }
+const { variant = 'banner', adSlot = '', class: className = '' } = Astro.props;
+---
+{SITE.ads && (
+  SITE.adsenseClient ? (
+    <div class:list={['ad-slot', 'ad-' + variant, className]}>
+      <ins class="adsbygoogle" style="display:block" data-ad-client={SITE.adsenseClient} data-ad-slot={adSlot} data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+  ) : (
+    <div class:list={['ad-slot', 'ad-placeholder', 'ad-' + variant, className]}>
+      <span>Ad space — {variant === 'banner' ? '728×90' : '300×250'}</span>
+    </div>
+  )
+)}
+<style>
+.ad-slot{width:100%;max-width:728px;margin:0 auto;display:flex;align-items:center;justify-content:center;min-height:90px;border-radius:14px}
+.ad-rect{max-width:300px;min-height:250px}
+.ad-placeholder{border:2px dashed rgba(255,255,255,.35);background:rgba(255,255,255,.06);color:#cbd5e1;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+</style>

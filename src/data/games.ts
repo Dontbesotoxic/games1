@@ -1,0 +1,21 @@
+export interface GameTile { slug: string; title: string; bg1: string; bg2: string; art: string; mode: string; }
+export const GAMES: GameTile[] = [
+  { slug: 'neon-snake', title: 'Neon Snake', bg1: '#065f46', bg2: '#10b981', art: 'snake', mode: 'snake' },
+  { slug: 'brick-pop', title: 'Brick Pop', bg1: '#9a3412', bg2: '#f59e0b', art: 'bricks', mode: 'bricks' },
+  { slug: 'sky-hop', title: 'Sky Hop', bg1: '#075985', bg2: '#38bdf8', art: 'bird', mode: 'bird' },
+  { slug: 'pong-duel', title: 'Pong Duel', bg1: '#312e81', bg2: '#818cf8', art: 'pong', mode: 'pong' },
+  { slug: 'star-catch', title: 'Star Catch', bg1: '#581c87', bg2: '#e879f9', art: 'stars', mode: 'catch' },
+  { slug: 'rock-dodge', title: 'Meteor Dodge', bg1: '#7f1d1d', bg2: '#fb7185', art: 'meteor', mode: 'dodge' },
+  { slug: 'whack-dot', title: 'Whack a Bot', bg1: '#14532d', bg2: '#4ade80', art: 'bot', mode: 'whack' },
+  { slug: 'memory-flip', title: 'Memory Flip', bg1: '#1e3a8a', bg2: '#60a5fa', art: 'cards', mode: 'memory' },
+  { slug: 'tic-tac-toe', title: 'Tic Tac Toe', bg1: '#701a75', bg2: '#f472b6', art: 'grid', mode: 'ttt' },
+  { slug: 'reaction-tap', title: 'Reflex Flash', bg1: '#78350f', bg2: '#facc15', art: 'bolt', mode: 'reflex' },
+  { slug: 'simon-glow', title: 'Simon Glow', bg1: '#164e63', bg2: '#22d3ee', art: 'simon', mode: 'simon' },
+  { slug: 'mine-sweep', title: 'Mini Mines', bg1: '#3f3f46', bg2: '#a1a1aa', art: 'mine', mode: 'mines' },
+  { slug: 'tile-2048', title: 'Merge 2048', bg1: '#831843', bg2: '#fb923c', art: 'nums', mode: 'merge' },
+  { slug: 'color-rush', title: 'Chroma Pick', bg1: '#115e59', bg2: '#2dd4bf', art: 'swatch', mode: 'color' },
+  { slug: 'aim-target', title: 'Target Snap', bg1: '#4c1d95', bg2: '#c084fc', art: 'target', mode: 'aim' },
+  { slug: 'sniper-range', title: 'Sniper Range', bg1: '#0f172a', bg2: '#22c55e', art: 'fps', mode: 'fps' },
+  { slug: 'space-shooter', title: 'Space Shooter', bg1: '#1e1b4b', bg2: '#6366f1', art: 'shooter', mode: 'shooter' },
+  { slug: 'asteroid-drift', title: 'Asteroid Drift', bg1: '#0c0a09', bg2: '#a16207', art: 'asteroids', mode: 'asteroids' },
+];

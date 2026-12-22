@@ -1,0 +1,28 @@
+const ART: Record<string, string> = {
+  snake: '<rect x="26" y="54" width="96" height="22" rx="11" fill="#4ade80"/><rect x="100" y="26" width="22" height="50" rx="11" fill="#86efac"/><circle cx="148" cy="38" r="11" fill="#fb7185"/><circle cx="114" cy="34" r="3" fill="#09090b"/>',
+  bricks: '<rect x="20" y="18" width="44" height="16" rx="4" fill="#fde047"/><rect x="68" y="18" width="44" height="16" rx="4" fill="#fb923c"/><rect x="116" y="18" width="44" height="16" rx="4" fill="#f43f5e"/><rect x="44" y="38" width="44" height="16" rx="4" fill="#38bdf8"/><rect x="92" y="38" width="44" height="16" rx="4" fill="#4ade80"/><circle cx="95" cy="68" r="8" fill="#fff"/><rect x="62" y="82" width="56" height="9" rx="4" fill="#e2e8f0"/>',
+  bird: '<rect x="122" y="0" width="26" height="34" rx="4" fill="#22c55e"/><rect x="122" y="68" width="26" height="32" rx="4" fill="#22c55e"/><circle cx="66" cy="50" r="18" fill="#fde047"/><polygon points="82,46 98,51 82,56" fill="#f97316"/><circle cx="72" cy="45" r="3.5" fill="#09090b"/>',
+  pong: '<line x1="90" y1="8" x2="90" y2="92" stroke="#fff" stroke-opacity=".4" stroke-dasharray="6 6" stroke-width="3"/><rect x="22" y="26" width="12" height="44" rx="6" fill="#fff"/><rect x="146" y="36" width="12" height="44" rx="6" fill="#fff"/><circle cx="98" cy="46" r="9" fill="#fde047"/>',
+  stars: '<polygon points="90,14 100,36 124,38 106,54 111,78 90,66 69,78 74,54 56,38 80,36" fill="#fde047"/><circle cx="42" cy="30" r="7" fill="#fff"/><circle cx="142" cy="68" r="6" fill="#bae6fd"/>',
+  meteor: '<circle cx="108" cy="42" r="22" fill="#fca5a5"/><circle cx="102" cy="38" r="6" fill="#b91c1c"/><circle cx="116" cy="48" r="5" fill="#b91c1c"/><polygon points="42,76 64,52 72,80" fill="#38bdf8"/>',
+  bot: '<rect x="58" y="26" width="64" height="52" rx="14" fill="#ecfccb"/><circle cx="78" cy="48" r="7" fill="#09090b"/><circle cx="102" cy="48" r="7" fill="#09090b"/><rect x="76" y="64" width="28" height="6" rx="3" fill="#16a34a"/><line x1="90" y1="12" x2="90" y2="26" stroke="#fde047" stroke-width="4"/>',
+  cards: '<rect x="36" y="18" width="46" height="64" rx="8" fill="#fff"/><rect x="96" y="18" width="46" height="64" rx="8" fill="#fde047" transform="rotate(8 119 50)"/><circle cx="59" cy="50" r="11" fill="#3b82f6"/>',
+  grid: '<line x1="70" y1="14" x2="70" y2="86" stroke="#fff" stroke-width="5"/><line x1="110" y1="14" x2="110" y2="86" stroke="#fff" stroke-width="5"/><line x1="32" y1="38" x2="148" y2="38" stroke="#fff" stroke-width="5"/><line x1="32" y1="62" x2="148" y2="62" stroke="#fff" stroke-width="5"/><circle cx="90" cy="50" r="8" fill="none" stroke="#fde047" stroke-width="4"/>',
+  bolt: '<polygon points="98,10 56,56 88,56 80,90 124,44 92,44" fill="#fef08a" stroke="#78350f" stroke-width="3"/>',
+  simon: '<circle cx="90" cy="50" r="34" fill="#09090b"/><path d="M90,50 L90,18 A32,32 0 0,1 122,50 Z" fill="#22c55e"/><path d="M90,50 L122,50 A32,32 0 0,1 90,82 Z" fill="#facc15"/><path d="M90,50 L90,82 A32,32 0 0,1 58,50 Z" fill="#3b82f6"/><path d="M90,50 L58,50 A32,32 0 0,1 90,18 Z" fill="#ef4444"/>',
+  mine: '<circle cx="90" cy="52" r="22" fill="#18181b"/><line x1="90" y1="18" x2="90" y2="86" stroke="#18181b" stroke-width="6"/><line x1="56" y1="52" x2="124" y2="52" stroke="#18181b" stroke-width="6"/><circle cx="83" cy="45" r="5" fill="#f87171"/>',
+  nums: '<rect x="30" y="22" width="36" height="54" rx="8" fill="#fde047"/><rect x="72" y="22" width="36" height="54" rx="8" fill="#fb923c"/><rect x="114" y="22" width="36" height="54" rx="8" fill="#38bdf8"/>',
+  swatch: '<circle cx="70" cy="46" r="22" fill="#fb7185"/><circle cx="98" cy="46" r="22" fill="#facc15" fill-opacity=".9"/><circle cx="84" cy="66" r="22" fill="#38bdf8" fill-opacity=".9"/>',
+  target: '<circle cx="90" cy="50" r="32" fill="#fff"/><circle cx="90" cy="50" r="22" fill="#ef4444"/><circle cx="90" cy="50" r="11" fill="#fff"/><circle cx="90" cy="50" r="5" fill="#ef4444"/>',
+  fps: '<circle cx="90" cy="50" r="30" fill="none" stroke="#22c55e" stroke-width="4"/><line x1="90" y1="10" x2="90" y2="26" stroke="#22c55e" stroke-width="3"/><line x1="90" y1="74" x2="90" y2="90" stroke="#22c55e" stroke-width="3"/><line x1="50" y1="50" x2="66" y2="50" stroke="#22c55e" stroke-width="3"/><line x1="114" y1="50" x2="130" y2="50" stroke="#22c55e" stroke-width="3"/><circle cx="90" cy="50" r="6" fill="#ef4444"/>',
+  shooter: '<polygon points="90,18 78,50 102,50" fill="#38bdf8"/><polygon points="90,42 82,58 98,58" fill="#0ea5e9"/><rect x="86" y="58" width="8" height="14" fill="#38bdf8"/><circle cx="70" cy="30" r="4" fill="#ef4444"/><circle cx="120" cy="24" r="5" fill="#ef4444"/><circle cx="100" cy="14" r="3" fill="#fde047"/>',
+  asteroids: '<circle cx="70" cy="50" r="22" fill="#52525b"/><circle cx="70" cy="50" r="22" fill="none" stroke="#94a3b8" stroke-width="2"/><circle cx="120" cy="38" r="12" fill="#52525b"/><circle cx="130" cy="70" r="8" fill="#52525b"/><polygon points="40,80 46,70 50,80" fill="#22c55e"/>',
+};
+
+export function tileBody(kind: string): string {
+  return ART[kind] || '';
+}
+
+export function tileImageSvg(kind: string, bg1: string, bg2: string): string {
+  return `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 100' width='480' height='267'><defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='${bg1}'/><stop offset='1' stop-color='${bg2}'/></linearGradient></defs><rect width='180' height='100' fill='url(#bg)'/>${tileBody(kind)}</svg>`;
+}
