@@ -2,18 +2,19 @@
 import { SITE } from '../data/site';
 interface Props { variant?: 'banner' | 'rect'; adSlot?: string; class?: string }
 const { variant = 'banner', adSlot = '', class: className = '' } = Astro.props;
+const showManual = SITE.ads && SITE.adsenseClient && adSlot;
+const showPlaceholder = SITE.ads && !showManual;
 ---
-{SITE.ads && (
-  SITE.adsenseClient ? (
-    <div class:list={['ad-slot', 'ad-' + variant, className]}>
-      <ins class="adsbygoogle" style="display:block" data-ad-client={SITE.adsenseClient} data-ad-slot={adSlot} data-ad-format="auto" data-full-width-responsive="true"></ins>
-      <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    </div>
-  ) : (
-    <div class:list={['ad-slot', 'ad-placeholder', 'ad-' + variant, className]}>
-      <span>Ad space — {variant === 'banner' ? '728×90' : '300×250'}</span>
-    </div>
-  )
+{showManual && (
+  <div class:list={['ad-slot', 'ad-' + variant, className]}>
+    <ins class="adsbygoogle" style="display:block" data-ad-client={SITE.adsenseClient} data-ad-slot={adSlot} data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+)}
+{showPlaceholder && (
+  <div class:list={['ad-slot', 'ad-placeholder', 'ad-' + variant, className]}>
+    <span>Ad space — {variant === 'banner' ? '728×90' : '300×250'}</span>
+  </div>
 )}
 <style>
 .ad-slot{width:100%;max-width:728px;margin:0 auto;display:flex;align-items:center;justify-content:center;min-height:90px;border-radius:14px}
